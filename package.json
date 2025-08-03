@@ -1,0 +1,29 @@
+{
+  "name": "schema-fetcher",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "babel src -d dist",
+    "test": "jest"
+  },
+  "keywords": [
+    "mongoose",
+    "typescript",
+    "schema",
+    "converter"
+  ],
+  "author": "Franklyn Edekobi <edekobifrank@gmail.com>",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.7.7"
+  },
+  "devDependencies": {
+    "@babel/preset-env": "^7.26.0",
+    "babel-cli": "^6.26.0",
+    "babel-jest": "^29.7.0",
+    "babel-preset-env": "^1.7.0",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0"
+  }
+}
